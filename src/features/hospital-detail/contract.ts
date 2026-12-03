@@ -1,0 +1,6 @@
+export const HOSPITAL_DETAIL_STATUSES = ["OPEN", "CLOSED", "UNKNOWN"] as const;
+export const HOSPITAL_DETAIL_CAPABILITIES = [
+  "CONFIRMED",
+  "NOT_CONFIRMED",
+  "UNKNOWN",
+] as const;
